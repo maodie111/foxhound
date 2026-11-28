@@ -30,6 +30,9 @@ diagnostics = [
     "victory-loader/diagnostics",
     "victory-shader/diagnostics",
 ]
+# Load the D3D12 Agility SDK's D3D12Core.dll from D3D12\ beside victory.exe
+# (shader model 6.6 bindless heaps, which Windows 10's own D3D12 refuses).
+agility-sdk = []
 
 [lints]
 workspace = true

@@ -12,6 +12,8 @@ mod shader;
 mod translate;
 #[cfg(windows)]
 mod warm;
+#[cfg(all(windows, feature = "agility-sdk"))]
+mod agility;
 
 use std::path::PathBuf;
 
